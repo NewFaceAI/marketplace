@@ -1,0 +1,20 @@
+{
+  "name": "newface",
+  "interface": {
+    "displayName": "NewFace"
+  },
+  "plugins": [
+    {
+      "name": "newface",
+      "source": {
+        "source": "local",
+        "path": "./plugins/newface"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

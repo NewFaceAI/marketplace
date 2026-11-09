@@ -1,0 +1,4 @@
+interface:
+  display_name: "NewFace"
+  short_description: "Turn a brief into images and video on the NewFace canvas"
+  default_prompt: "Use $newface to turn this product photo into detail-page images, then a short brand commercial."

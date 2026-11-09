@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "newface": {
+      "type": "http",
+      "url": "https://mcp.newface.ai/mcp",
+      "tool_timeout_sec": 1200
+    }
+  }
+}

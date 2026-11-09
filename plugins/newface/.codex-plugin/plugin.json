@@ -1,0 +1,30 @@
+{
+  "name": "newface",
+  "version": "1.0.0",
+  "description": "AI video creation that turns natural language into marketing videos, recreates reference videos, reuses product assets, and creates content in batches. Results stay editable on the NewFace canvas.",
+  "author": {
+    "name": "NewFace",
+    "url": "https://newface.ai"
+  },
+  "homepage": "https://newface.ai",
+  "repository": "https://github.com/NewFaceAI/marketplace",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "NewFace",
+    "shortDescription": "NewFace canvas, shots, and ads",
+    "longDescription": "AI video creation that turns natural language into marketing videos, recreates reference videos, reuses product assets, and creates content in batches. From concept to finished video, results remain editable on the NewFace canvas. Built for product marketing, advertising, and social media content.",
+    "developerName": "NewFace",
+    "category": "Creativity",
+    "capabilities": ["Read", "Write", "Interactive"],
+    "brandColor": "#111111",
+    "websiteURL": "https://newface.ai",
+    "logo": "./assets/newface-icon.png",
+    "composerIcon": "./assets/newface-icon.png",
+    "defaultPrompt": [
+      "Create a UGC-style video featuring this product for TikTok. Include the product name and a call to action.",
+      "This is a new product photo. Use NewFace to make a set of images for the detail page.",
+      "On the NewFace canvas I specify, turn the existing product images into key visuals, then a brand commercial."
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}

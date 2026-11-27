@@ -12,7 +12,7 @@ Read a reference only at the step that needs it.
 ## Steps
 
 1. **Understand the request.** Extract the product, selling points, audience, platform, style, count, duration, and aspect ratio. Use the Defaults below for anything the user left out, and say each assumption in the reply. If the product itself cannot be inferred, ask once. The model choice in step 5 is the other stop.
-2. **Look at source media.** If the user supplied an image or video, take it in through [upload.md](references/upload.md) or [library.md](references/library.md), then read the picture with [media.md](references/media.md).
+2. **Take in source media.** If the user supplied an image or video, take it in through [upload.md](references/upload.md) or [library.md](references/library.md). If the asset shows a real person, or a tool returns a real-person or compliance error, follow [media.md](references/media.md) before generating.
 3. **Choose a canvas.** Follow [projects.md](references/projects.md). Read the canvas before changing it.
 4. **Write the plan in the reply.** For each piece, give the hook, the selling points, and the shot list (shot number, duration, picture, spoken line or caption). Do not put that plan on the canvas, and do not create a text node for it.
 5. **Choose a model.** Follow [models.md](references/models.md). If the user has not named a model and has not left the choice to you, list the fitting display names and wait. Do not ask whether to generate.
@@ -36,7 +36,7 @@ State each assumption as an assumption. The user can correct it.
 
 - **UGC product video.** Put the hook in the first 3 seconds: a pain point, a contrast, or the product in use. Show the selling point in the middle. End with a call to action. Sound like a real user, not an ad narrator.
 - **Product image set.** Hero on white, product centered. Scene shot shows where it is used. Detail shot shows material and function. Later shots use the product image as a `--left` reference so the product stays the same.
-- **Reference-video remake.** First recognize the reference video's pacing, shots, and caption structure. Match them shot by shot in the plan, then replace the product with the user's.
+- **Reference-video remake.** Match the pacing, shots, and caption structure the user described, shot by shot, then replace the product with the user's. If they did not describe that structure, ask once.
 - **Batch.** Write every plan in the reply before generating any of them. Change the hook or the scene on each piece. Do not change a single word and call it a new version.
 
 ## When blocked

@@ -1,6 +1,6 @@
 {
   "name": "newface",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "AI video creation that turns natural language into marketing videos, recreates reference videos, reuses product assets, and creates content in batches. Results stay editable on the NewFace canvas.",
   "author": {
     "name": "NewFace",

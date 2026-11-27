@@ -1,17 +1,4 @@
-# Recognition and compliance
-
-You cannot see pixels. When you need the shot, the motion, the style, or the words on screen, recognize the file first. Do not describe the picture from the file name.
-
-## recognize_media
-
-Read only.
-
-| Field | Rule |
-| --- | --- |
-| `media_urls` | Required, 1–10 URLs |
-| `question` | Optional. Include it when a specific question should narrow the summary |
-
-Send several URLs in one call when you can. Each returned item has a type, size, and aspect ratio. Video also has a duration, plus a content summary. Use those summaries to decide later prompts and how to reference the file. If recognition fails, say it failed. Do not invent what is in the picture.
+# Compliance
 
 ## verify_compliance
 
